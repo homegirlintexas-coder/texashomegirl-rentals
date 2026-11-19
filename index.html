@@ -321,20 +321,14 @@ legend{font-weight:500;font-size:.95rem;margin-bottom:8px}
 /* Photos: NTREIS Matrix agent photo report, November 18, 2026. Listing data: Matrix lease pull, November 9, 2026. */
 const DEP = "Deposit only $1,800";
 const LISTINGS = [
-  { id:"PRI-03", beds:4, city:"Princeton", zip:"75407", rent:1525, notes:[],
-    photos:["https://media-ntreis.harstatic.com/568859518/hr/568859876.jpeg", "https://media-ntreis.harstatic.com/568859518/hr/568859878.jpeg", "https://media-ntreis.harstatic.com/568859518/hr/568859881.jpeg"] },
   { id:"PRI-02", beds:4, city:"Princeton", zip:"75407", rent:1575, notes:[],
     photos:["photos/PRI-02-1.webp", "photos/PRI-02-2.webp", "photos/PRI-02-3.webp", "photos/PRI-02-4.webp", "photos/PRI-02-5.webp", "photos/PRI-02-6.webp"] },
   { id:"PRI-06", beds:3, city:"Princeton", zip:"75407", rent:1649, notes:[],
     photos:["photos/PRI-06-1.webp", "photos/PRI-06-2.webp", "photos/PRI-06-3.webp", "photos/PRI-06-4.webp", "photos/PRI-06-5.webp", "photos/PRI-06-6.webp"] },
-  { id:"MCK-12", beds:3, city:"McKinney", zip:"75071", rent:1975, notes:[],
-    photos:["https://photos.zillowstatic.com/fp/8b23b84b6c223508d0006d7a3ff087ee-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/c89aa778c5499b091509892caca747eb-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/d73c0449acffb3529eed5a972826d02b-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/8b0a6e050b533f1d9574db32844c98b5-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/e1a11769fdb8118904dcaa9b838da5ac-cc_ft_960.webp"] },
   { id:"DAL-02", beds:3, city:"Dallas", zip:"75228", rent:1995, notes:[],
     photos:["photos/DAL-02-1.webp", "photos/DAL-02-2.webp", "photos/DAL-02-3.webp", "photos/DAL-02-4.webp", "photos/DAL-02-5.webp", "photos/DAL-02-6.webp"] },
   { id:"MEL-01", beds:4, city:"Melissa", zip:"75454", rent:2100, notes:[],
     photos:["photos/MEL-01-1.webp", "photos/MEL-01-2.webp", "photos/MEL-01-3.webp", "photos/MEL-01-4.webp", "photos/MEL-01-5.webp", "photos/MEL-01-6.webp"] },
-  { id:"MCK-14", beds:3, city:"McKinney", zip:"75071", rent:2175, notes:[],
-    photos:["https://photos.zillowstatic.com/fp/630439854031ba6fa9df661f361a72aa-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/850e66b67bebb81e8449b98aa04ef24e-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/4f968870b0ea752a47f921b0ce7d7458-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/5188d6f04b7a5dc3913152dab6cfdcb9-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/f39391b7cb8c93815f829efa7f42d891-cc_ft_960.webp"] },
   { id:"CRO-01", beds:3, city:"Fort Worth", zip:"76036", rent:2199, notes:[],
     photos:["photos/CRO-01-1.webp", "photos/CRO-01-2.webp", "photos/CRO-01-3.webp", "photos/CRO-01-4.webp", "photos/CRO-01-5.webp", "photos/CRO-01-6.webp"] },
   { id:"FOR-06", beds:4, city:"Forney", zip:"75126", rent:2199, notes:[],
@@ -361,16 +355,12 @@ const LISTINGS = [
     photos:["photos/FRI-02-1.webp", "photos/FRI-02-2.webp", "photos/FRI-02-3.webp", "photos/FRI-02-4.webp", "photos/FRI-02-5.webp", "photos/FRI-02-6.webp"] },
   { id:"FTW-10", beds:4, city:"Fort Worth", zip:"76179", rent:2900, notes:[],
     photos:["photos/FTW-10-1.webp", "photos/FTW-10-2.webp", "photos/FTW-10-3.webp", "photos/FTW-10-4.webp", "photos/FTW-10-5.webp", "photos/FTW-10-6.webp"] },
-  { id:"FTW-24", beds:3, city:"Fort Worth", zip:"76123", rent:2900, notes:[],
-    photos:["https://photos.zillowstatic.com/fp/2c96983cf999525ecc874b0852c60c67-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/9845b79b5c16b8332af9097a4928eb0f-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/dc6457759ce115f3e842309797b23bcd-cc_ft_960.webp"] },
   { id:"BUR-01", beds:6, city:"Burleson", zip:"76028", rent:3370, notes:[],
     photos:["photos/BUR-01-1.webp", "photos/BUR-01-2.webp", "photos/BUR-01-3.webp", "photos/BUR-01-4.webp", "photos/BUR-01-5.webp", "photos/BUR-01-6.webp"] },
   { id:"LAV-03", beds:5, city:"Lavon", zip:"75166", rent:3500, notes:[],
     photos:["photos/LAV-03-1.webp", "photos/LAV-03-2.webp", "photos/LAV-03-3.webp", "photos/LAV-03-4.webp", "photos/LAV-03-5.webp", "photos/LAV-03-6.webp"] },
   { id:"MCK-13", beds:4, city:"McKinney", zip:"75072", rent:3500, notes:[],
     photos:["photos/MCK-13-1.webp", "photos/MCK-13-2.webp", "photos/MCK-13-3.webp", "photos/MCK-13-4.webp", "photos/MCK-13-5.webp", "photos/MCK-13-6.webp"] },
-  { id:"MCK-15", beds:5, city:"McKinney", zip:"75071", rent:3500, notes:[],
-    photos:[] },
   { id:"ROY-03", beds:4, city:"Royse City", zip:"75189", rent:3555, notes:[],
     photos:["photos/ROY-03-1.webp", "photos/ROY-03-2.webp", "photos/ROY-03-3.webp", "photos/ROY-03-4.webp", "photos/ROY-03-5.webp", "photos/ROY-03-6.webp"] },
   { id:"WYL-01", beds:5, city:"Wylie", zip:"75098", rent:3573, notes:[],
@@ -386,11 +376,7 @@ const LISTINGS = [
   { id:"MCK-16", beds:5, city:"McKinney", zip:"75071", rent:3850, notes:[],
     photos:["photos/MCK-16-1.webp", "photos/MCK-16-2.webp", "photos/MCK-16-3.webp", "photos/MCK-16-4.webp", "photos/MCK-16-5.webp", "photos/MCK-16-6.webp"] },
   { id:"HEA-01", beds:5, city:"Forney", zip:"75126", rent:4109, notes:[],
-    photos:["photos/HEA-01-1.webp", "photos/HEA-01-2.webp", "photos/HEA-01-3.webp", "photos/HEA-01-4.webp", "photos/HEA-01-5.webp", "photos/HEA-01-6.webp"] },
-  { id:"MCK-17", beds:4, city:"McKinney", zip:"75072", rent:4200, notes:[],
-    photos:[] },
-  { id:"LIT-02", beds:5, city:"Little Elm", zip:"75068", rent:4200, notes:[],
-    photos:["https://photos.zillowstatic.com/fp/0b4b1f4608477e69c4a456a92f0f06d4-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/afc9bd6163a6a9db2df140b76fd230f1-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/e4b82cac4ace0b8cd0dd53646bfe128c-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/40c456ae8da4d1600baf9d23880dac11-cc_ft_960.webp", "https://photos.zillowstatic.com/fp/90e6c53e38724abf3f0fcc5f7aab26ae-cc_ft_960.webp"] }
+    photos:["photos/HEA-01-1.webp", "photos/HEA-01-2.webp", "photos/HEA-01-3.webp", "photos/HEA-01-4.webp", "photos/HEA-01-5.webp", "photos/HEA-01-6.webp"] }
 ];
 
 /* Paste your GoHighLevel form link here when it's ready.
