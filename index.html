@@ -411,9 +411,14 @@ const LISTINGS = [
     photos:["photos/PRI-02-1.webp", "photos/PRI-02-2.webp", "photos/PRI-02-3.webp", "photos/PRI-02-4.webp", "photos/PRI-02-5.webp", "photos/PRI-02-6.webp"] }
 ];
 
-/* Paste your GoHighLevel form link here when it's ready.
-   While empty, the page runs in PREVIEW mode (nothing is saved). */
-const GHL_FORM_URL = "https://api.leadconnectorhq.com/widget/form/vKfqPYOinGqbCAJvycZz?notrack=true";
+/* Tour & Apply form (Google Forms). Empty = PREVIEW mode, nothing is saved.
+   FORM_LISTING_FIELD is the "Listing ID" question, prefilled from the card
+   that was clicked, so every response says which home it is for.
+   Opens in a new tab: the document uploads need a Google sign-in, which
+   does not work reliably inside an iframe. */
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSflrEjHQu_5_QD-hMwQhdaEtREAjLhCUHDr9NZ_mgjz39zlMw/viewform";
+const FORM_LISTING_FIELD = "entry.1320731519";
+const applyUrl = id => FORM_URL + "?usp=pp_url&" + FORM_LISTING_FIELD + "=" + encodeURIComponent(id);
 
 const HOUSING_AUTHORITIES = ["Dallas Housing Authority","Fort Worth Housing Solutions","Dallas County","Tarrant County","Other"];
 
@@ -470,7 +475,8 @@ let current = null, lastFocus = null, hasVoucher = null;
 grid.addEventListener("click", e => {
   const b = e.target.closest("[data-req]"); if(!b) return;
   current = LISTINGS.find(l => l.id === b.dataset.req); lastFocus = b;
-  GHL_FORM_URL ? showGHL() : step1();
+  if (FORM_URL) { window.open(applyUrl(current.id), "_blank", "noopener"); return; }
+  step1();
   modal.classList.add("open"); document.body.style.overflow = "hidden";
 });
 function closeModal(){ modal.classList.remove("open"); document.body.style.overflow = ""; if(lastFocus) lastFocus.focus(); }
@@ -481,15 +487,15 @@ const summary = () => `${current.beds} bedrooms in ${current.city}, TX${current.
 const head = (n, title, sub) => `
   <button class="close" aria-label="Close">×</button>
   <div class="steps"><span class="on"></span><span class="${n>=2?'on':''}"></span></div>
-  ${GHL_FORM_URL ? "" : '<div class="preview-note"><b>Preview mode.</b> Nothing is saved yet. Connect your GoHighLevel form before sharing this page.</div>'}
+  ${FORM_URL ? "" : '<div class="preview-note"><b>Preview mode.</b> Nothing is saved yet. Add your Tour &amp; Apply form link before sharing this page.</div>'}
   <h3 id="mTitle">${title}</h3><p class="sub">${sub}</p>`;
 
-function showGHL(){
-  const url = GHL_FORM_URL + (GHL_FORM_URL.includes("?") ? "&" : "?") + "listing_id=" + encodeURIComponent(current.id);
+/* Kept as a fallback if a popup blocker stops the new tab. */
+function showForm(){
+  const url = applyUrl(current.id);
   sheet.innerHTML = `<button class="close" aria-label="Close">×</button>
     <h3 id="mTitle">Tour &amp; Apply: ${current.id}</h3><p class="sub">${summary()}</p>
-    <iframe class="ghl-frame" src="${url}" title="Tour and apply form"></iframe>
-    <p class="sub" style="margin-top:14px;text-align:center">Form not loading? <a href="${url}" target="_blank" rel="noopener">Open it in a new tab</a>.</p>`;
+    <p class="sub" style="margin-top:18px;text-align:center"><a href="${url}" target="_blank" rel="noopener">Open the application</a></p>`;
 }
 
 function step1(){
