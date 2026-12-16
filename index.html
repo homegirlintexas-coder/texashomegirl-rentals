@@ -263,7 +263,7 @@ legend{font-weight:500;font-size:.95rem;margin-bottom:8px}
       </div>
     </div>
     <p class="count" id="count"></p>
-    <p class="count" style="margin-top:-10px">Updated December 4, 2026 · verified in NTREIS Matrix</p>
+    <p class="count" style="margin-top:-10px">Updated December 16, 2026 · verified in NTREIS Matrix</p>
     <div class="grid" id="grid"></div>
   </div>
 </section>
@@ -335,8 +335,6 @@ const LISTINGS = [
     photos:["photos/MEL-03-1.webp", "photos/MEL-03-2.webp", "photos/MEL-03-3.webp", "photos/MEL-03-4.webp", "photos/MEL-03-5.webp", "photos/MEL-03-6.webp"] },
   { id:"ARL-04", beds:5, city:"Arlington", zip:"76002", rent:3798, notes:[],
     photos:["photos/ARL-04-1.webp", "photos/ARL-04-2.webp", "photos/ARL-04-3.webp", "photos/ARL-04-4.webp", "photos/ARL-04-5.webp", "photos/ARL-04-6.webp"] },
-  { id:"FRI-01", beds:4, city:"Frisco", zip:"75036", rent:3750, notes:[],
-    photos:["photos/FRI-01-1.webp", "photos/FRI-01-2.webp", "photos/FRI-01-3.webp", "photos/FRI-01-4.webp", "photos/FRI-01-5.webp", "photos/FRI-01-6.webp"] },
   { id:"FOR-08", beds:5, city:"Forney", zip:"75126", rent:3650, notes:[],
     photos:["photos/FOR-08-1.webp", "photos/FOR-08-2.webp", "photos/FOR-08-3.webp", "photos/FOR-08-4.webp", "photos/FOR-08-5.webp", "photos/FOR-08-6.webp"] },
   { id:"WYL-01", beds:5, city:"Wylie", zip:"75098", rent:3573, notes:[],
@@ -353,8 +351,6 @@ const LISTINGS = [
     photos:["photos/ROW-01-1.webp", "photos/ROW-01-2.webp", "photos/ROW-01-3.webp", "photos/ROW-01-4.webp", "photos/ROW-01-5.webp", "photos/ROW-01-6.webp"] },
   { id:"FOR-07", beds:5, city:"Forney", zip:"75126", rent:3550, notes:[],
     photos:["photos/FOR-07-1.webp", "photos/FOR-07-2.webp", "photos/FOR-07-3.webp", "photos/FOR-07-4.webp", "photos/FOR-07-5.webp", "photos/FOR-07-6.webp"] },
-  { id:"LAV-03", beds:5, city:"Lavon", zip:"75166", rent:3500, notes:[],
-    photos:["photos/LAV-03-1.webp", "photos/LAV-03-2.webp", "photos/LAV-03-3.webp", "photos/LAV-03-4.webp", "photos/LAV-03-5.webp", "photos/LAV-03-6.webp"] },
   { id:"MCK-13", beds:4, city:"McKinney", zip:"75072", rent:3500, notes:[],
     photos:["photos/MCK-13-1.webp", "photos/MCK-13-2.webp", "photos/MCK-13-3.webp", "photos/MCK-13-4.webp", "photos/MCK-13-5.webp", "photos/MCK-13-6.webp"] },
   { id:"MEL-02", beds:4, city:"Melissa", zip:"75454", rent:3450, notes:[],
@@ -375,8 +371,6 @@ const LISTINGS = [
     photos:["photos/MES-03-1.webp", "photos/MES-03-2.webp", "photos/MES-03-3.webp", "photos/MES-03-4.webp", "photos/MES-03-5.webp", "photos/MES-03-6.webp"] },
   { id:"CEL-03", beds:4, city:"Celina", zip:"75078", rent:2800, notes:[],
     photos:["photos/CEL-03-1.webp", "photos/CEL-03-2.webp", "photos/CEL-03-3.webp", "photos/CEL-03-4.webp", "photos/CEL-03-5.webp", "photos/CEL-03-6.webp"] },
-  { id:"FRI-02", beds:4, city:"Frisco", zip:"75035", rent:2775, notes:[],
-    photos:["photos/FRI-02-1.webp", "photos/FRI-02-2.webp", "photos/FRI-02-3.webp", "photos/FRI-02-4.webp", "photos/FRI-02-5.webp", "photos/FRI-02-6.webp"] },
   { id:"WES-01", beds:4, city:"Weston", zip:"75009", rent:2700, notes:["Landlord covers HOA"],
     photos:["photos/WES-01-1.webp", "photos/WES-01-2.webp", "photos/WES-01-3.webp", "photos/WES-01-4.webp", "photos/WES-01-5.webp", "photos/WES-01-6.webp"] },
   { id:"CEL-01", beds:4, city:"Celina", zip:"75078", rent:2700, notes:[],
@@ -385,16 +379,8 @@ const LISTINGS = [
     photos:["photos/LIT-03-1.webp", "photos/LIT-03-2.webp", "photos/LIT-03-3.webp", "photos/LIT-03-4.webp", "photos/LIT-03-5.webp", "photos/LIT-03-6.webp"] },
   { id:"FOR-09", beds:4, city:"Forney", zip:"75126", rent:2499, notes:[],
     photos:["photos/FOR-09-1.webp", "photos/FOR-09-2.webp", "photos/FOR-09-3.webp", "photos/FOR-09-4.webp", "photos/FOR-09-5.webp", "photos/FOR-09-6.webp"] },
-  { id:"PRI-05", beds:4, city:"Princeton", zip:"75407", rent:2495, notes:[],
-    photos:["photos/PRI-05-1.webp", "photos/PRI-05-2.webp", "photos/PRI-05-3.webp", "photos/PRI-05-4.webp", "photos/PRI-05-5.webp", "photos/PRI-05-6.webp"] },
   { id:"PRI-09", beds:4, city:"Princeton", zip:"75407", rent:2199, notes:[],
     photos:["photos/PRI-09-1.webp", "photos/PRI-09-2.webp", "photos/PRI-09-3.webp", "photos/PRI-09-4.webp", "photos/PRI-09-5.webp", "photos/PRI-09-6.webp"] },
-  { id:"CEL-02", beds:4, city:"Celina", zip:"76227", rent:2190, notes:[],
-    photos:["photos/CEL-02-1.webp", "photos/CEL-02-2.webp", "photos/CEL-02-3.webp", "photos/CEL-02-4.webp", "photos/CEL-02-5.webp", "photos/CEL-02-6.webp"] },
-  { id:"MCK-18", beds:3, city:"McKinney", zip:"75071", rent:2175, notes:[],
-    photos:["photos/MCK-18-1.webp", "photos/MCK-18-2.webp", "photos/MCK-18-3.webp", "photos/MCK-18-4.webp", "photos/MCK-18-5.webp", "photos/MCK-18-6.webp"] },
-  { id:"FOR-06", beds:4, city:"Forney", zip:"75126", rent:2149, notes:[],
-    photos:["photos/FOR-06-1.webp", "photos/FOR-06-2.webp", "photos/FOR-06-3.webp", "photos/FOR-06-4.webp", "photos/FOR-06-5.webp", "photos/FOR-06-6.webp"] },
   { id:"PRI-08", beds:4, city:"Princeton", zip:"75407", rent:1975, notes:[],
     photos:["photos/PRI-08-1.webp", "photos/PRI-08-2.webp", "photos/PRI-08-3.webp", "photos/PRI-08-4.webp", "photos/PRI-08-5.webp", "photos/PRI-08-6.webp"] },
   { id:"PRI-02", beds:4, city:"Princeton", zip:"75407", rent:1575, notes:[],
